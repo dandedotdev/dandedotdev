@@ -170,7 +170,7 @@ Shell                    1 repo              ░░░░░░░░░░░�
 <!--END_SECTION:waka-->
 
 <p align="center">
-  <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=316p7m2vvcxokdsievmqatijttte&cover_image=true&theme=novatorem&show_offline=true&background_color=121212&interchange=false&bar_color=53b14f&bar_color_cover=false">
+  <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=316p7m2vvcxokdsievmqatijttte&cover_image=true&theme=novatorem&show_offline=true&background_color=121212&interchange=true&profanity=true&hide_remaster=false">
 </p>
 
 <p align="center">
