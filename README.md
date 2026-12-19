@@ -87,28 +87,28 @@
 ---
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-2%2C520%20hrs%2035%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-2%2C523%20hrs%2018%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-717%20hrs%2047%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-720%20hrs%2035%20mins-blue?style=flat)
 
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                1934 commits        ████████░░░░░░░░░░░░░░░░░   31.55 % 
-🌆 Daytime                3308 commits        █████████████░░░░░░░░░░░░   53.96 % 
-🌃 Evening                771 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.58 % 
-🌙 Night                  117 commits         ░░░░░░░░░░░░░░░░░░░░░░░░░   01.91 % 
+🌞 Morning                1893 commits        ████████░░░░░░░░░░░░░░░░░   31.58 % 
+🌆 Daytime                3215 commits        █████████████░░░░░░░░░░░░   53.64 % 
+🌃 Evening                769 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.83 % 
+🌙 Night                  117 commits         ░░░░░░░░░░░░░░░░░░░░░░░░░   01.95 % 
 ```
 📅 **I'm Most Productive on Tuesday** 
 
 ```text
-Monday                   1044 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.03 % 
-Tuesday                  1286 commits        █████░░░░░░░░░░░░░░░░░░░░   20.98 % 
-Wednesday                1173 commits        █████░░░░░░░░░░░░░░░░░░░░   19.14 % 
-Thursday                 1132 commits        █████░░░░░░░░░░░░░░░░░░░░   18.47 % 
-Friday                   902 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.71 % 
-Saturday                 267 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   04.36 % 
-Sunday                   326 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   05.32 % 
+Monday                   1032 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.22 % 
+Tuesday                  1252 commits        █████░░░░░░░░░░░░░░░░░░░░   20.89 % 
+Wednesday                1113 commits        █████░░░░░░░░░░░░░░░░░░░░   18.57 % 
+Thursday                 1107 commits        █████░░░░░░░░░░░░░░░░░░░░   18.47 % 
+Friday                   897 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.96 % 
+Saturday                 267 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   04.45 % 
+Sunday                   326 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   05.44 % 
 ```
 
 
@@ -118,43 +118,42 @@ Sunday                   326 commits         █░░░░░░░░░░�
 🕑︎ Time Zone: Asia/Taipei
 
 💬 Programming Languages: 
-Markdown                 33 hrs              ████████████████░░░░░░░░░   64.01 % 
-Python                   5 hrs 53 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.44 % 
-TypeScript               3 hrs 33 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.89 % 
-Other                    2 hrs 52 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.58 % 
-Text                     2 hrs 51 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.55 % 
+Markdown                 31 hrs 22 mins      ████████████████░░░░░░░░░   65.51 % 
+Python                   4 hrs 37 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.67 % 
+TypeScript               4 hrs               ██░░░░░░░░░░░░░░░░░░░░░░░   08.35 % 
+Text                     2 hrs 42 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.66 % 
+Other                    2 hrs 5 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.37 % 
 
 🔥 Editors: 
-Claude Code              50 hrs 45 mins      █████████████████████████   98.43 % 
-Antigravity CLI          38 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.25 % 
-Codex Exec               6 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.22 % 
-Codex Vscode             2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.07 % 
+Claude Code              47 hrs 26 mins      █████████████████████████   99.05 % 
+Antigravity CLI          19 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.69 % 
+Codex Exec               6 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.23 % 
 Codex CLI                0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.03 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 51 hrs 34 mins (100.0%)
+⏱ AI Coding Time: 47 hrs 53 mins (100.0%)
 
-✍️ 93,264 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 83,672 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 131,797,399 Input Tokens, 40,063,668 Output Tokens
+🔤 127,985,946 Input Tokens, 38,730,755 Output Tokens
 
-💵 $2382.39 Estimated AI Cost This Week
+💵 $2312.70 Estimated AI Cost This Week
 
-🧠 546 AI Sessions, 2783 AI Prompts
+🧠 415 AI Sessions, 2526 AI Prompts
 
-Opus                     93,221 lines        ████████████████████████░   96.98 % 
-Fable                    2,902 lines         █░░░░░░░░░░░░░░░░░░░░░░░░   03.02 % 
+Opus                     83,630 lines        ████████████████████████░   96.64 % 
+Fable                    2,902 lines         █░░░░░░░░░░░░░░░░░░░░░░░░   03.35 % 
 Haiku                    2 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Sonnet                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📚 Verbose Prompter — average 3,600 characters per prompt
-🔁 Iterative Prompter — average 5 prompts per session
+📚 Verbose Prompter — average 3,816 characters per prompt
+🔁 Iterative Prompter — average 6 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
@@ -171,7 +170,7 @@ GLSL                     1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 18/12/2026 04:59:04 UTC
+ Last Updated on 19/12/2026 04:51:03 UTC
 <!--END_SECTION:waka-->
 
 <p align="center">
