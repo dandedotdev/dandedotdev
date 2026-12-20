@@ -118,41 +118,41 @@ Sunday                   326 commits         █░░░░░░░░░░�
 🕑︎ Time Zone: Asia/Taipei
 
 💬 Programming Languages: 
-Markdown                 31 hrs 22 mins      ████████████████░░░░░░░░░   65.51 % 
-Python                   4 hrs 37 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.67 % 
-TypeScript               4 hrs               ██░░░░░░░░░░░░░░░░░░░░░░░   08.35 % 
-Text                     2 hrs 42 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.66 % 
-Other                    2 hrs 5 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.37 % 
+Markdown                 28 hrs 18 mins      ████████████████░░░░░░░░░   65.91 % 
+Python                   4 hrs 11 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.78 % 
+TypeScript               3 hrs 36 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.39 % 
+Text                     2 hrs 11 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.12 % 
+Other                    1 hr 55 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.47 % 
 
 🔥 Editors: 
-Claude Code              47 hrs 26 mins      █████████████████████████   99.05 % 
-Antigravity CLI          19 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.69 % 
-Codex Exec               6 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.23 % 
+Claude Code              42 hrs 29 mins      █████████████████████████   98.94 % 
+Antigravity CLI          19 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.77 % 
+Codex Exec               6 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.26 % 
 Codex CLI                0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.03 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 47 hrs 53 mins (100.0%)
+⏱ AI Coding Time: 42 hrs 57 mins (100.0%)
 
-✍️ 83,672 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 71,547 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 127,985,946 Input Tokens, 38,730,755 Output Tokens
+🔤 103,324,026 Input Tokens, 31,846,165 Output Tokens
 
-💵 $2312.70 Estimated AI Cost This Week
+💵 $1925.54 Estimated AI Cost This Week
 
-🧠 415 AI Sessions, 2526 AI Prompts
+🧠 362 AI Sessions, 2107 AI Prompts
 
-Opus                     83,630 lines        ████████████████████████░   96.64 % 
-Fable                    2,902 lines         █░░░░░░░░░░░░░░░░░░░░░░░░   03.35 % 
+Opus                     70,881 lines        ████████████████████████░   96.06 % 
+Fable                    2,902 lines         █░░░░░░░░░░░░░░░░░░░░░░░░   03.93 % 
 Haiku                    2 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Sonnet                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📚 Verbose Prompter — average 3,816 characters per prompt
+📚 Verbose Prompter — average 3,916 characters per prompt
 🔁 Iterative Prompter — average 6 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
@@ -170,7 +170,7 @@ GLSL                     1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 19/12/2026 04:51:03 UTC
+ Last Updated on 20/12/2026 04:40:32 UTC
 <!--END_SECTION:waka-->
 
 <p align="center">
