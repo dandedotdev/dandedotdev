@@ -10,7 +10,7 @@ jobs:
     name: Update Readme with Metrics
     runs-on: ubuntu-latest
     steps:
-      - uses: anmol098/waka-readme-stats@master
+      - uses: docker://wakareadmestats/waka-readme-stats@sha256:7245d435836897cd5862b2ad6a3813994954ff4ca6b098ae6cfbe41a0546dc3d
         with:
           WAKATIME_API_KEY: ${{ secrets.WAKATIME_API_KEY }}
           GH_TOKEN: ${{ secrets.GH_TOKEN }}
